@@ -1,0 +1,9 @@
+<suite name="Red Bus automation">
+
+    <test name="Bus Booking">
+        <classes>
+            <class name="RedBus_TestNG.RedBus_TestNG.AppTest"/>
+        </classes>
+    </test>
+
+</suite>

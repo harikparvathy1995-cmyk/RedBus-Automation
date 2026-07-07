@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-06T10:04:10 IST" name="Default suite" finished-at="2026-07-06T10:04:33 IST" duration-ms="22125">
+    <groups>
+    </groups>
+    <test started-at="2026-07-06T10:04:10 IST" name="Default test" finished-at="2026-07-06T10:04:33 IST" duration-ms="22125">
+      <class name="RedBus_TestNG.RedBus_TestNG.AppTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RedBus_TestNG.RedBus_TestNG.AppTest@408d971b]" started-at="2026-07-06T10:04:10 IST" name="setUp" finished-at="2026-07-06T10:04:13 IST" duration-ms="2268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchBus()[pri:1, instance:RedBus_TestNG.RedBus_TestNG.AppTest@408d971b]" started-at="2026-07-06T10:04:13 IST" name="searchBus" finished-at="2026-07-06T10:04:17 IST" duration-ms="4017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchBus -->
+        <test-method signature="selectBus()[pri:2, instance:RedBus_TestNG.RedBus_TestNG.AppTest@408d971b]" started-at="2026-07-06T10:04:17 IST" name="selectBus" finished-at="2026-07-06T10:04:19 IST" duration-ms="2320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectBus -->
+        <test-method signature="selectSeat()[pri:3, instance:RedBus_TestNG.RedBus_TestNG.AppTest@408d971b]" started-at="2026-07-06T10:04:19 IST" name="selectSeat" finished-at="2026-07-06T10:04:20 IST" duration-ms="960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectSeat -->
+        <test-method signature="boardingAndDropPoint()[pri:4, instance:RedBus_TestNG.RedBus_TestNG.AppTest@408d971b]" started-at="2026-07-06T10:04:20 IST" name="boardingAndDropPoint" finished-at="2026-07-06T10:04:22 IST" duration-ms="1723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- boardingAndDropPoint -->
+        <test-method signature="passengerInfo()[pri:5, instance:RedBus_TestNG.RedBus_TestNG.AppTest@408d971b]" started-at="2026-07-06T10:04:22 IST" name="passengerInfo" finished-at="2026-07-06T10:04:25 IST" duration-ms="3398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- passengerInfo -->
+        <test-method signature="payment()[pri:6, instance:RedBus_TestNG.RedBus_TestNG.AppTest@408d971b]" started-at="2026-07-06T10:04:25 IST" name="payment" finished-at="2026-07-06T10:04:33 IST" duration-ms="7317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- payment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RedBus_TestNG.RedBus_TestNG.AppTest@408d971b]" started-at="2026-07-06T10:04:33 IST" name="tearDown" finished-at="2026-07-06T10:04:33 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RedBus_TestNG.RedBus_TestNG.AppTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
